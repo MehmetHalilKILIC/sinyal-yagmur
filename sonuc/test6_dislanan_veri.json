@@ -1,0 +1,7 @@
+{
+ "2022_pencere": 117800,
+ "tamlik_lt_0.6_pay_tum": 0.115,
+ "radar>=20_pencere": 861,
+ "radar>=20_icinde_tamlik_lt_0.6_pay": 0.108,
+ "radar>=20_icinde_tamlik_lt_0.6_ve_kesinti_var_pay": 0.052
+}

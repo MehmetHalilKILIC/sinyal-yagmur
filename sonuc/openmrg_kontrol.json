@@ -1,0 +1,19 @@
+{
+  "altlink": 728,
+  "taban_dBm_medyan": -75.5,
+  "dakika_durum_orani": {
+    "normal": 0.9802226605613104,
+    "alt_sinir": 1.613323045668572e-05,
+    "bosluk": 0.010959678785307927,
+    "rsl_eksik_tsl_var": 0.008801527422925047
+  },
+  "yogun_yagis_pencere_durumu(olcer>=50mm/saat,<=10km)": {
+    "normal": 0,
+    "alt_sinir": 0,
+    "bosluk": 0,
+    "rsl_eksik_tsl_var": 0
+  },
+  "ilgili_altlink": 0,
+  "olcer_1dk_15dk_toplam>=50mm_saat_dakika_sayisi": 0,
+  "olcer_1dk_15dk_toplam>=100mm_saat_dakika_sayisi": 0
+}

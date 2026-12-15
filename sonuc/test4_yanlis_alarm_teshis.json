@@ -1,0 +1,29 @@
+{
+ "kuru_yanlis_alarm": 6031,
+ "isabet": 337,
+ "islak_dk_medyan_FA": 15.0,
+ "islak_dk_medyan_isabet": 30.0,
+ "gecerli_dk_medyan_FA": 12.0,
+ "gecerli_dk_medyan_isabet": 30.0,
+ "FA_R_medyan": 43.691513337509015,
+ "isabet_R_medyan": 31.15128444741156,
+ "FA_kesinti_2saat_icinde_pay": 0.7620626761731056,
+ "isabet_kesinti_2saat_icinde_pay": 0.599406528189911,
+ "FA_pencere_basina_es_zamanli_FA_link_medyan": 1.0,
+ "FA_gecerli_dk_lt5_pay": 0.01326479854087216,
+ "isabet_gecerli_dk_lt5_pay": 0.020771513353115726,
+ "FA_ay_dagilimi": {
+  "1": 51,
+  "2": 83,
+  "3": 923,
+  "4": 672,
+  "5": 831,
+  "6": 92,
+  "7": 1814,
+  "8": 308,
+  "9": 403,
+  "10": 312,
+  "11": 365,
+  "12": 177
+ }
+}

@@ -1,0 +1,51 @@
+{
+  "dakika_istatistik": {
+    "dakika_toplam_altlink": 287698586,
+    "dakika_K1": 0,
+    "dakika_K2": 125517,
+    "dakika_veri_boslugu": 29613418,
+    "dakika_sistemik": 0,
+    "dakika_toplam": 1050702
+  },
+  "alt_link_sayisi": 286,
+  "etiket_dagilimi": {
+    "teknik_olasi": 12768,
+    "belirsiz": 2089,
+    "yagis_olasi": 896
+  },
+  "yagis_olasi": {
+    "olay": 896,
+    "sure_dk_medyan": 2.0,
+    "sure_dk_p90": 11.0,
+    "olcer_max_mm_saat_medyan": 31.20000076
+  },
+  "teknik_olasi": {
+    "olay": 12768,
+    "sure_dk_medyan": 3.0,
+    "sure_dk_p90": 11.0,
+    "olcer_max_mm_saat_medyan": 0.0
+  },
+  "belirsiz": {
+    "olay": 2089,
+    "sure_dk_medyan": 3.0,
+    "sure_dk_p90": 13.0,
+    "olcer_max_mm_saat_medyan": 1.600000024
+  },
+  "yagis_olasi_yogunluk_sinifi": {
+    "10-20": 260,
+    "20-50": 449,
+    "50-100": 177,
+    ">=100": 10
+  },
+  "yagis_olasi_sure_sinifi": {
+    "1-5": 697,
+    "6-15": 155,
+    "16-60": 35,
+    ">60": 9
+  },
+  "yagis_olasi_ayri_link": 133,
+  "yagis_olasi_ayri_gun": 85,
+  "yakin_olcer_15dk_ornek_ge50_mm_saat": 388,
+  "yakin_olcer_15dk_ornek_ge100_mm_saat": 21,
+  "yakin_olcer_sayisi": 167
+}

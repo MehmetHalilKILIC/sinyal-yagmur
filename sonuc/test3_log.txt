@@ -1,0 +1,477 @@
+kod/yontem_karsilastirma_standart.py:37: RuntimeWarning: All-NaN slice encountered
+  mn = np.nanmin(r, axis=2)
+kod/yontem_karsilastirma_standart.py:37: RuntimeWarning: All-NaN slice encountered
+  mn = np.nanmin(r, axis=2)
+kod/yontem_karsilastirma_standart.py:37: RuntimeWarning: All-NaN slice encountered
+  mn = np.nanmin(r, axis=2)
+kod/yontem_karsilastirma_standart.py:37: RuntimeWarning: All-NaN slice encountered
+  mn = np.nanmin(r, axis=2)
+kod/yontem_karsilastirma_standart.py:37: RuntimeWarning: All-NaN slice encountered
+  mn = np.nanmin(r, axis=2)
+kod/yontem_karsilastirma_standart.py:37: RuntimeWarning: All-NaN slice encountered
+  mn = np.nanmin(r, axis=2)
+kod/yontem_karsilastirma_standart.py:37: RuntimeWarning: All-NaN slice encountered
+  mn = np.nanmin(r, axis=2)
+kod/yontem_karsilastirma_standart.py:37: RuntimeWarning: All-NaN slice encountered
+  mn = np.nanmin(r, axis=2)
+kod/yontem_karsilastirma_standart.py:37: RuntimeWarning: All-NaN slice encountered
+  mn = np.nanmin(r, axis=2)
+kod/yontem_karsilastirma_standart.py:37: RuntimeWarning: All-NaN slice encountered
+  mn = np.nanmin(r, axis=2)
+kod/yontem_karsilastirma_standart.py:37: RuntimeWarning: All-NaN slice encountered
+  mn = np.nanmin(r, axis=2)
+kod/yontem_karsilastirma_standart.py:37: RuntimeWarning: All-NaN slice encountered
+  mn = np.nanmin(r, axis=2)
+numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+CML_202101010000_202101312359.nc 149
+numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+CML_202102010000_202102282359.nc 298
+numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+CML_202103010000_202103312359.nc 446
+numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+CML_202104010000_202104302359.nc 594
+numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+CML_202105010000_202105312359.nc 742
+numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+CML_202106010000_202106302359.nc 890
+numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+CML_202107010000_202107312359.nc 1037
+numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+CML_202108010000_202108312359.nc 1184
+numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+CML_202109010000_202109302359.nc 1331
+numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+CML_202110010000_202110312359.nc 1477
+numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+CML_202111010000_202111302359.nc 1623
+numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+CML_202112010000_202112312359.nc 1769
+numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+CML_202201010000_202201312359.nc 1915
+numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+CML_202202010000_202202282359.nc 2060
+numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+CML_202203010000_202203312359.nc 2204
+numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+CML_202204010000_202204302359.nc 2347
+numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+CML_202205010000_202205312359.nc 2487
+numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+CML_202206010000_202206302359.nc 2628
+numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+CML_202207010000_202207312359.nc 2769
+numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+CML_202208010000_202208312359.nc 2909
+numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+CML_202209010000_202209302359.nc 3049
+numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+CML_202210010000_202210312359.nc 3189
+numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+CML_202211010000_202211302359.nc 3329
+numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+CML_202212010000_202212312359.nc 3469
+{
+  "hat": "kayan std ýslak/kuru + baseline_constant + Schleiss WAA",
+  "esik_secimi_2021_CSI5_M0": {
+    "0.6": 0.19081853853963723,
+    "0.8": 0.19312122289370778,
+    "1.2": 0.1916294458229942,
+    "1.6": 0.19354597744080076
+  },
+  "secilen_esik_dB": 1.6,
+  "ogrenilen_2021": {
+    "u": 0.2,
+    "mu": -50.0,
+    "egitim_kesintili_pencere": 885
+  },
+  "2021_egitim": {
+    "kesintili_ve_radar>=10": {
+      "n_pencere": 456,
+      "M0_RMSE": 17.983221190234858,
+      "M0_bias": -1.0345972088782596,
+      "M1_RMSE": 22.16655988912646,
+      "M1_bias": 4.858071822270479,
+      "M2a_RMSE": 16.84564526185163,
+      "M2a_bias": -2.4860723263610436,
+      "M2b_RMSE": 18.837318181718352,
+      "M2b_bias": -1.9846033546406059
+    },
+    "radar>=20_tum": {
+      "n_pencere": 822,
+      "M0_RMSE": 21.590612570140365,
+      "M0_bias": -8.673598208632514,
+      "M1_RMSE": 21.919051972309525,
+      "M1_bias": -7.21920783845727,
+      "M2a_RMSE": 21.349981737344255,
+      "M2a_bias": -9.36010637427328,
+      "M2b_RMSE": 21.843285981837294,
+      "M2b_bias": -9.181765929876912
+    },
+    "radar>=1_tum": {
+      "n_pencere": 100173,
+      "M0_RMSE": 10.339995763863692,
+      "M0_bias": -1.8825217732498687,
+      "M1_RMSE": 11.000372841429126,
+      "M1_bias": -1.7763578414457595,
+      "M2a_RMSE": 7.249860494966363,
+      "M2a_bias": -1.949939681878282,
+      "M2b_RMSE": 10.343434771158455,
+      "M2b_bias": -1.8687571141539474
+    },
+    "tespit_5": {
+      "esik_mm_saat": 5.0,
+      "olay_radar": 16376,
+      "M0": {
+        "isabet": 5182,
+        "kacirma": 11194,
+        "yanlis_alarm": 10398,
+        "POD": 0.31643869076697606,
+        "FAR": 0.6673940949935815,
+        "CSI": 0.19354597744080076
+      },
+      "M1": {
+        "isabet": 5240,
+        "kacirma": 11136,
+        "yanlis_alarm": 12505,
+        "POD": 0.31998045920859797,
+        "FAR": 0.704705550859397,
+        "CSI": 0.18143416086700598
+      },
+      "M2a": {
+        "isabet": 5221,
+        "kacirma": 11155,
+        "yanlis_alarm": 12130,
+        "POD": 0.3188202247191011,
+        "FAR": 0.6990951530171172,
+        "CSI": 0.18315442363011297
+      },
+      "M2b": {
+        "isabet": 5197,
+        "kacirma": 11179,
+        "yanlis_alarm": 11511,
+        "POD": 0.31735466536394724,
+        "FAR": 0.6889514005266938,
+        "CSI": 0.18635923548606878
+      }
+    },
+    "tespit_20": {
+      "esik_mm_saat": 20.0,
+      "olay_radar": 822,
+      "M0": {
+        "isabet": 335,
+        "kacirma": 487,
+        "yanlis_alarm": 3954,
+        "POD": 0.4075425790754258,
+        "FAR": 0.9218932152016787,
+        "CSI": 0.07014237855946398
+      },
+      "M1": {
+        "isabet": 360,
+        "kacirma": 462,
+        "yanlis_alarm": 5866,
+        "POD": 0.43795620437956206,
+        "FAR": 0.9421779633793768,
+        "CSI": 0.05382775119617225
+      },
+      "M2a": {
+        "isabet": 325,
+        "kacirma": 497,
+        "yanlis_alarm": 3511,
+        "POD": 0.3953771289537713,
+        "FAR": 0.9152763295099061,
+        "CSI": 0.07500576967459036
+      },
+      "M2b": {
+        "isabet": 319,
+        "kacirma": 503,
+        "yanlis_alarm": 3991,
+        "POD": 0.3880778588807786,
+        "FAR": 0.9259860788863109,
+        "CSI": 0.06627882817369624
+      }
+    },
+    "tespit_50": {
+      "esik_mm_saat": 50.0,
+      "olay_radar": 43,
+      "M0": {
+        "isabet": 8,
+        "kacirma": 35,
+        "yanlis_alarm": 1292,
+        "POD": 0.18604651162790697,
+        "FAR": 0.9938461538461538,
+        "CSI": 0.00599250936329588
+      },
+      "M1": {
+        "isabet": 8,
+        "kacirma": 35,
+        "yanlis_alarm": 2544,
+        "POD": 0.18604651162790697,
+        "FAR": 0.9968652037617555,
+        "CSI": 0.0030923850019327404
+      },
+      "M2a": {
+        "isabet": 6,
+        "kacirma": 37,
+        "yanlis_alarm": 833,
+        "POD": 0.13953488372093023,
+        "FAR": 0.9928486293206198,
+        "CSI": 0.00684931506849315
+      },
+      "M2b": {
+        "isabet": 7,
+        "kacirma": 36,
+        "yanlis_alarm": 1177,
+        "POD": 0.16279069767441862,
+        "FAR": 0.9940878378378378,
+        "CSI": 0.005737704918032787
+      }
+    },
+    "tepe_hatasi_kesintili_firtinalar": {
+      "M0": {
+        "n": 294,
+        "medyan_tepe_hatasi": -0.779100816190696,
+        "ortalama_mutlak": 16.83507890457463
+      },
+      "M1": {
+        "n": 294,
+        "medyan_tepe_hatasi": 0.9370064044627284,
+        "ortalama_mutlak": 17.823026621736698
+      },
+      "M2a": {
+        "n": 294,
+        "medyan_tepe_hatasi": -2.2297637991596444,
+        "ortalama_mutlak": 16.02557672387709
+      },
+      "M2b": {
+        "n": 294,
+        "medyan_tepe_hatasi": -2.5451417757704418,
+        "ortalama_mutlak": 17.315712647649054
+      }
+    }
+  },
+  "2022_test": {
+    "kesintili_ve_radar>=10": {
+      "n_pencere": 549,
+      "M0_RMSE": 24.765297423689756,
+      "M0_bias": 2.4337955336738606,
+      "M1_RMSE": 30.78461442141469,
+      "M1_bias": 8.50395246333628,
+      "M2a_RMSE": 21.69908323799343,
+      "M2a_bias": 0.14779710976697635,
+      "M2b_RMSE": 27.55944195667831,
+      "M2b_bias": 1.8340120642775577
+    },
+    "radar>=20_tum": {
+      "n_pencere": 861,
+      "M0_RMSE": 33.67154386923615,
+      "M0_bias": -7.890483581410411,
+      "M1_RMSE": 34.2544345500236,
+      "M1_bias": -6.218528705865645,
+      "M2a_RMSE": 32.87867145465393,
+      "M2a_bias": -8.784570285144051,
+      "M2b_RMSE": 33.85175424971707,
+      "M2b_bias": -8.153211059970499
+    },
+    "radar>=1_tum": {
+      "n_pencere": 95529,
+      "M0_RMSE": 7.772922100745275,
+      "M0_bias": -2.02597414708325,
+      "M1_RMSE": 8.514880628961185,
+      "M1_bias": -1.902788726475592,
+      "M2a_RMSE": 6.7790311330641,
+      "M2a_bias": -2.0616796150851893,
+      "M2b_RMSE": 7.906321415359463,
+      "M2b_bias": -2.0140775006008482
+    },
+    "tespit_5": {
+      "esik_mm_saat": 5.0,
+      "olay_radar": 16643,
+      "M0": {
+        "isabet": 4812,
+        "kacirma": 11831,
+        "yanlis_alarm": 14709,
+        "POD": 0.2891305654028721,
+        "FAR": 0.7534962348240356,
+        "CSI": 0.15348303138555755
+      },
+      "M1": {
+        "isabet": 4880,
+        "kacirma": 11763,
+        "yanlis_alarm": 16068,
+        "POD": 0.2932163672414829,
+        "FAR": 0.7670421997326714,
+        "CSI": 0.14918528935220568
+      },
+      "M2a": {
+        "isabet": 4842,
+        "kacirma": 11801,
+        "yanlis_alarm": 15661,
+        "POD": 0.2909331250375533,
+        "FAR": 0.7638394381310052,
+        "CSI": 0.14988855869242199
+      },
+      "M2b": {
+        "isabet": 4805,
+        "kacirma": 11838,
+        "yanlis_alarm": 15076,
+        "POD": 0.2887099681547798,
+        "FAR": 0.7583119561390272,
+        "CSI": 0.15148649074687096
+      }
+    },
+    "tespit_20": {
+      "esik_mm_saat": 20.0,
+      "olay_radar": 861,
+      "M0": {
+        "isabet": 337,
+        "kacirma": 524,
+        "yanlis_alarm": 6895,
+        "POD": 0.3914053426248548,
+        "FAR": 0.9534015486725663,
+        "CSI": 0.043450232078390924
+      },
+      "M1": {
+        "isabet": 357,
+        "kacirma": 504,
+        "yanlis_alarm": 8151,
+        "POD": 0.4146341463414634,
+        "FAR": 0.9580394922425952,
+        "CSI": 0.0396138482023968
+      },
+      "M2a": {
+        "isabet": 323,
+        "kacirma": 538,
+        "yanlis_alarm": 6723,
+        "POD": 0.37514518002322883,
+        "FAR": 0.9541583877377235,
+        "CSI": 0.042589662447257384
+      },
+      "M2b": {
+        "isabet": 320,
+        "kacirma": 541,
+        "yanlis_alarm": 6610,
+        "POD": 0.3716608594657375,
+        "FAR": 0.9538239538239538,
+        "CSI": 0.04283228483469415
+      }
+    },
+    "tespit_50": {
+      "esik_mm_saat": 50.0,
+      "olay_radar": 57,
+      "M0": {
+        "isabet": 20,
+        "kacirma": 37,
+        "yanlis_alarm": 2367,
+        "POD": 0.3508771929824561,
+        "FAR": 0.9916212819438626,
+        "CSI": 0.00825082508250825
+      },
+      "M1": {
+        "isabet": 24,
+        "kacirma": 33,
+        "yanlis_alarm": 3092,
+        "POD": 0.42105263157894735,
+        "FAR": 0.9922978177150192,
+        "CSI": 0.007621467132422992
+      },
+      "M2a": {
+        "isabet": 18,
+        "kacirma": 39,
+        "yanlis_alarm": 1528,
+        "POD": 0.3157894736842105,
+        "FAR": 0.9883570504527813,
+        "CSI": 0.011356466876971609
+      },
+      "M2b": {
+        "isabet": 22,
+        "kacirma": 35,
+        "yanlis_alarm": 1698,
+        "POD": 0.38596491228070173,
+        "FAR": 0.9872093023255814,
+        "CSI": 0.012535612535612535
+      }
+    },
+    "tepe_hatasi_kesintili_firtinalar": {
+      "M0": {
+        "n": 433,
+        "medyan_tepe_hatasi": -1.5911110016977936,
+        "ortalama_mutlak": 15.050233361281267
+      },
+      "M1": {
+        "n": 433,
+        "medyan_tepe_hatasi": 0.7017219817229794,
+        "ortalama_mutlak": 17.672822434357847
+      },
+      "M2a": {
+        "n": 433,
+        "medyan_tepe_hatasi": -2.714299178662463,
+        "ortalama_mutlak": 13.967363449136819
+      },
+      "M2b": {
+        "n": 433,
+        "medyan_tepe_hatasi": -2.5178588283714323,
+        "ortalama_mutlak": 15.890212825083044
+      }
+    },
+    "bootstrap_RMSE_farki_kesintili": {
+      "M2a-M0": {
+        "n_blok": 377,
+        "fark_medyan": -3.008348881513797,
+        "ci95": [
+          -5.73886334850229,
+          -1.0521002630655445
+        ]
+      },
+      "M1-M0": {
+        "n_blok": 377,
+        "fark_medyan": 5.995916606126297,
+        "ci95": [
+          2.643592861571078,
+          9.781471993471461
+        ]
+      }
+    }
+  },
+  "2022_tum_esikler_M0": {
+    "0.6": {
+      "CSI5": 0.16279906457996043,
+      "CSI20": 0.03971475589687329
+    },
+    "0.8": {
+      "CSI5": 0.15656998874175737,
+      "CSI20": 0.040289723856948845
+    },
+    "1.2": {
+      "CSI5": 0.15668366741786266,
+      "CSI20": 0.04216281895504253
+    },
+    "1.6": {
+      "CSI5": 0.15348303138555755,
+      "CSI20": 0.043450232078390924
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "A_taban_dBm": {
+    "min": -104.0,
+    "p10": -101.0,
+    "medyan": -98.0,
+    "p90": -79.0,
+    "max": -45.0,
+    "en_sik_degerler": {
+      "-100.0": 67,
+      "-101.0": 30,
+      "-103.0": 18,
+      "-85.0": 17,
+      "-99.0": 16,
+      "-84.0": 12,
+      "-86.0": 12,
+      "-87.0": 11
+    }
+  },
+  "B_sistemik_olmayan_bosluk_olayi_<=10km_olcer": 75018,
+  "B_60dk_ve_alti": 72274,
+  "B_60dk_alti_olcer_>=10_mm_saat": 443,
+  "B_60dk_alti_olcer_>=50_mm_saat": 106,
+  "B_60dk_alti_olcer_0_mm": 65190,
+  "C_yogun_yagis_15dk_pencere_altlink_durumu(olcer>=50mm/saat,<=10km)": {
+    "normal": 455,
+    "alt_sinir": 110,
+    "bosluk": 133
+  },
+  "C_ilgili_link_sayisi": 128
+}
